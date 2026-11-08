@@ -26,3 +26,4 @@ builds the map.
 - [moonwell](https://github.com/wc3-dev/moonwell): the framework, build and analyzers
 - [moonwell-editor](https://github.com/wc3-dev/moonwell-editor): the editor
 - [www](https://github.com/wc3-dev/www): the website, docs and tutorials
+- [MirrorImaged](https://github.com/wc3-dev/mirror-imaged): headless Warcraft III: Reforged for automated testing.
