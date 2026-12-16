@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://www.wc3.dev/">
-    <img src="wc3-dev-horizontal.svg" alt="WC3.DEV" width="256" />
+    <img src="icon-text/wc3-dev-horizontal.svg" alt="WC3.DEV" width="256" />
   </a>
 </div>
 
