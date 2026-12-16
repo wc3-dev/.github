@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0.5 128 128" role="img">
+<title>White Blaze</title>
+<path fill="#102647" d="M6 6L43 21 64 14 85 21 122 6 115 56 126 81 110 77 118 98 87 94 64 123 41 94 10 98 18 77 2 81 13 56Z"/>
+<path fill="#93b6e0" d="M12 14L43 26 64 22 85 26 116 14 110 57 118 74 102 71 110 92 85 88 64 116 43 88 18 92 26 71 10 74 18 57Z"/>
+<path fill="#f5fbff" d="M12 14L43 26 56 53H72L85 26 116 14 104 54 114 72 96 63 83 92 64 116 45 92 32 63 14 72 24 54Z"/>
+<path fill="#345583" d="M20 24L40 35 27 42Z M18 92L33 69 43 88Z"/>
+<path fill="#102647" d="M24 44L53 54 57 68 39 64Z"/>
+<path fill="#ffaf23" d="M33 51L50 57 52 62 43 60Z"/>
+<g transform="translate(128 0) scale(-1 1)">
+<path fill="#345583" d="M20 24L40 35 27 42Z M18 92L33 69 43 88Z"/>
+<path fill="#102647" d="M24 44L53 54 57 68 39 64Z"/>
+<path fill="#ffaf23" d="M33 51L50 57 52 62 43 60Z"/>
+</g>
+<g transform="translate(64 93) scale(1.08)">
+<path fill="#102647" d="M-14 -5L-10 -8H10L14 -5 5 4 1 6V10L10 14 0 12 -10 14 -1 10V6L-5 4Z"/>
+</g>
+<g transform="translate(64 36) scale(0.9166666666666666 1)">
+<path fill="#102647" d="M0 -24L16 0 0 24 -16 0Z"/>
+<path fill="#ffc453" d="M0 -18L12 0 0 18 -12 0Z"/>
+<path fill="#fff3bc" d="M0 -18V3L-12 0Z"/>
+<path fill="#f99529" d="M-12 0L0 3 12 0 0 18Z"/>
+<path fill="#bc521d" d="M12 0L0 3V18Z"/>
+</g>
+</svg>

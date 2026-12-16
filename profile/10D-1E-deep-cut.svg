@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 -0.5 128 128" role="img">
+<title>Deep Cut</title>
+<defs>
+<linearGradient id="wc3r10D-1E-ice" x2="0" y2="1"><stop offset="0" stop-color="#d6ffff"/><stop offset="0.5" stop-color="#73d6ff"/><stop offset="1" stop-color="#2182f8"/></linearGradient>
+<linearGradient id="wc3r10D-1E-deep" x2="0" y2="1"><stop offset="0" stop-color="#5ecbff"/><stop offset="0.5" stop-color="#2369da"/><stop offset="1" stop-color="#203581"/></linearGradient>
+<linearGradient id="wc3r10D-1E-blue" x2="0" y2="1"><stop offset="0" stop-color="#61e6fc"/><stop offset="0.5" stop-color="#287bff"/><stop offset="1" stop-color="#122883"/></linearGradient>
+</defs>
+<path fill="#112647" d="M1 63L24 35 18 6 46 23 50 50 64 25V84L44 120 37 104Z" />
+<path fill="url(#wc3r10D-1E-deep)" d="M5 63L26 39 28 50 17 63 32 79 36 98Z" />
+<path fill="#b1f5ff" d="M5 63L26 39 28 50 17 63Z" />
+<path fill="url(#wc3r10D-1E-blue)" d="M23 12L43 26 49 74 64 45V72L45 111Z" />
+<path fill="#1857bf" d="M23 12L40 54 45 111Z" />
+<path fill="#a8f3ff" d="M23 12L43 26 40 54Z" />
+<path fill="url(#wc3r10D-1E-ice)" d="M40 54L43 26 49 74 45 111Z" />
+<path fill="#58beff" d="M49 74L64 45V58Z" />
+<g transform="translate(128 0) scale(-1 1)">
+<path fill="#112647" d="M1 63L24 35 18 6 46 23 50 50 64 25V84L44 120 37 104Z" />
+<path fill="url(#wc3r10D-1E-deep)" d="M5 63L26 39 28 50 17 63 32 79 36 98Z" />
+<path fill="#b1f5ff" d="M5 63L26 39 28 50 17 63Z" />
+<path fill="url(#wc3r10D-1E-blue)" d="M23 12L43 26 49 74 64 45V72L45 111Z" />
+<path fill="#1857bf" d="M23 12L40 54 45 111Z" />
+<path fill="#a8f3ff" d="M23 12L43 26 40 54Z" />
+<path fill="url(#wc3r10D-1E-ice)" d="M40 54L43 26 49 74 45 111Z" />
+<path fill="#58beff" d="M49 74L64 45V58Z" />
+</g>
+<path fill="#16284a" d="M64 1L80 23 64 70 48 23Z M64 78L79 102 64 126 49 102Z" />
+<g transform="translate(64 6) rotate(0) scale(1.2 1.08)">
+<path fill="#ffcb55" d="M0 0L10 15 0 50 -10 15Z" />
+<path fill="#fff6b8" d="M0 0V20L-10 15Z" />
+<path fill="#f89c2b" d="M-10 15L0 20V50Z" />
+<path fill="#bf591b" d="M0 20L10 15 0 50Z" />
+</g>
+<g transform="translate(64 102) scale(1)">
+<g transform="scale(1.1 1.125)">
+<path fill="#eda43c" d="M0 -16L10 0 0 16 -10 0Z" />
+<path fill="#fff3b7" d="M0 -16V3L-10 0Z" />
+<path fill="#ffce61" d="M0 -16L10 0 0 3Z" />
+<path fill="#b95220" d="M10 0L0 3V16Z" />
+</g>
+</g>
+</svg>
