@@ -1,10 +1,11 @@
 <div align="center">
   <a href="https://www.wc3.dev/">
-    <img src="wc3-dev-horizontal.svg" alt="WC3.DEV" width="256" />
+    <img src="icon-text/wc3-dev-horizontal.svg" alt="WC3.DEV" width="512" />
   </a>
 </div>
-
+<div align="center">
 An open toolchain for making Warcraft III maps without the World Editor.
+</div></br>
 
 The goal is that you can build a whole map without ever opening the World Editor, a 1-to-1 or better replacement for each of its tools.
 
