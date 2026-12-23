@@ -28,7 +28,6 @@ Website: [wc3.dev](https://wc3.dev)
 Moonwell is a C# framework for Warcraft III maps. You write your map's code and object data in C#, and Moonwell
 builds the map.
 
-- [moonwell](https://github.com/wc3-dev/moonwell): the framework, build and analyzers
 - [moonwell-editor](https://github.com/wc3-dev/moonwell-editor): the editor
 - [www](https://github.com/wc3-dev/www): the website, docs and tutorials
 - [MirrorImaged](https://github.com/wc3-dev/mirror-imaged): headless Warcraft III: Reforged for automated testing.
